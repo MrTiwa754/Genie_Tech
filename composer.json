@@ -1,0 +1,15 @@
+{
+    "name": "edu-innov/gestion-ecole",
+    "description": "Mini système de gestion des étudiants et enseignants.",
+    "autoload": {
+        "psr-4": {
+            "EduInnov\\GestionEcole\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "hernandez"
+        }
+    ],
+    "require": {}
+}
